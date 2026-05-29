@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* background: linear-gradient(to right, #74ebd5, #ACB6E5); */
+
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+
+    text-align: center;
+
+    width: 350px;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+textarea{
+    width: 100%;
+    height: 120px;
+
+    padding: 10px;
+
+    font-size: 18px;
+
+    border: 2px solid #ccc;
+
+    border-radius: 10px;
+
+    resize: none;
+
+    outline: none;
+}
+
+p{
+    margin-top: 15px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
